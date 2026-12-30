@@ -23,8 +23,6 @@ dsh plugin --profile desktop add github:YGtemple/dsh-multi-router-intl
 
 ## 参考与许可
 
-基于 [AndroidSix/dsh-multi-router](https://github.com/AndroidSix/dsh-multi-router)；我的改动范围见参考对照与提交记录。
+基础路由来自 [AndroidSix/dsh-multi-router](https://github.com/AndroidSix/dsh-multi-router)。我把沿用的部分和自己的修改列在[实现对照表](docs/reference-comparison.md)里，另附[上游版本](upstream-lock.json)和[第三方声明](THIRD_PARTY_NOTICES.md)。
 
 许可文件：[LICENSE](LICENSE)。
-
-具体第三方归属见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
